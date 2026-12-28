@@ -77,6 +77,6 @@ DOMAIN,stun.voipbuster.com
 DOMAIN,stun.voipstunt.com
 DOMAIN,stun.voxgratia.org
 DOMAIN,stun.counterpath.com
-DOMAIN,2026.ip138.com
+DOMAIN-SUFFIX,ipip.net
 
 
