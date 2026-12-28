@@ -45,7 +45,7 @@ DOMAIN-SUFFIX,null-addr.biz
 DOMAIN-SUFFIX,null-addr.info
 DOMAIN-SUFFIX,addr.tools
 
-# WebRTC / STUN 相关
+# WebRTC / STUN 相关kk
 
 # 常见外国 STUN / WebRTC 服务器
 
@@ -78,5 +78,6 @@ DOMAIN,stun.voipstunt.com
 DOMAIN,stun.voxgratia.org
 DOMAIN,stun.counterpath.com
 DOMAIN-SUFFIX,ipip.net
-
+DOMAIN,myip.ipip.net
+DOMAIN,2026.ip138.com
 
